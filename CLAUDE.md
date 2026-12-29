@@ -59,20 +59,22 @@ Ovo su izričite odluke vlasnika sajta, ne predlozi:
 
 ## Sekcije (po redu)
 1. Cover — hero: naslov, pilule, 3 brojke, social linkovi
-2. About — „Ko sam", mindset kartice, oblast fokusa
-3. Services — „Šta donosim timu": 6 redova mapiranih na ono što pozicija traži
-4. Reels — „Short-form video": levak + 2 brojke + pilule formata
-5. Work — „Odabrani projekti": 3 featured tamne kartice, 3 standard 2-kolonske,
+2. VideoWork — „Video radovi": 3 vertikalna (9:16) Drive videa, sva tri su
+   koncepti za portfolio, pa dugme ka Drive folderu
+3. About — „Ko sam", mindset kartice, oblast fokusa
+4. Services — „Šta donosim timu": 6 redova mapiranih na ono što pozicija traži
+5. Reels — „Short-form video": levak + 2 brojke + pilule formata
+6. Work — „Odabrani projekti": 3 featured tamne kartice, 3 standard 2-kolonske,
    pa podnaslov `Bonus: alati koje sam napravio za ugostiteljstvo` i još 2 featured
-6. Canva — „Canva ekspertiza", samo 2x2 kartice (skill barovi sa procentima
+7. Canva — „Canva ekspertiza", samo 2x2 kartice (skill barovi sa procentima
    obrisani — nisu bili proverljivi)
-7. AI — „AI Workflow", lista alata
-8. Process — „Kako radim sa sadržajem": petlja od 5 koraka, bez rokova.
+8. AI — „AI Workflow", lista alata
+9. Process — „Kako radim sa sadržajem": petlja od 5 koraka, bez rokova.
    Crveni slot pored naslova koraka nosi princip („jedan poziv, ne dva"),
    ne rok — komponenta je ista, promenjena je samo namena polja `time`
-9. Reviews — „Šta kažu klijenti": 1 tamni citat + 1 kartica preko cele širine
+10. Reviews — „Šta kažu klijenti": 1 tamni citat + 1 kartica preko cele širine
    (stat red 100% / 6 / 70% obrisan)
-10. Contact — „Kontakt": 5 kontakt kartica + tamni mailto CTA
+11. Contact — „Kontakt": 5 kontakt kartica + tamni mailto CTA
 
 Reels stoji pre Projekata namerno: prvo metod, pa dokazi.
 

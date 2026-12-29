@@ -1,8 +1,8 @@
 'use client'
 import { useState, useEffect } from 'react'
 
-const sections = ['cover', 'about', 'services', 'reels', 'work', 'canva', 'ai', 'process', 'reviews', 'contact']
-const labels   = ['Intro', 'O meni', 'Šta donosim', 'Reels', 'Projekti', 'Canva', 'AI', 'Metod', 'Reference', 'Kontakt']
+const sections = ['cover', 'video', 'about', 'services', 'reels', 'work', 'canva', 'ai', 'process', 'reviews', 'contact']
+const labels   = ['Intro', 'Video radovi', 'O meni', 'Šta donosim', 'Reels', 'Projekti', 'Canva', 'AI', 'Metod', 'Reference', 'Kontakt']
 
 export default function Nav() {
   const [active, setActive] = useState('cover')
