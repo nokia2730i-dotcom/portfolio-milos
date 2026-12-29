@@ -79,7 +79,7 @@ export default function Cover() {
             }}
           >
             {[
-              ['76K', 'Pregleda jedne objave'],
+              ['76.705', 'Pregleda jedne objave'],
               ['660', 'Novih pratilaca iz jedne objave'],
               ['20+', 'Godina rada sa ljudima'],
             ].map(([num, lbl]) => (
